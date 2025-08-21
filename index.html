@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Australia - Land Down Under</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇦🇺</text></svg>">
+</head>
+<body> 
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="flag-icon">🇦u</span>
+                Australia
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#culture">Culture</a></li>
+                <li><a href="#food">Food</a></li>
+                <li><a href="#geography">Geography</a></li>
+                <li><a href="#economy">Economy</a></li>
+                <li><a href="#famous">Famous People</a></li>
+                <li><a href="#environment">Environment</a></li>
+                <li><a href="#facts">Key Facts</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Australia</h1>
+            <p class="hero-subtitle">
+                Experience the diverse land of extraordinary culture, breathtaking geography, 
+                unique wildlife, and vibrant celebrations. From the bustling cities to the vast Outback, 
+                Australia offers adventures that will captivate your soul.
+            </p>
+            <button class="cta-button" onclick="scrollToSection('culture')">Explore Australia</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.pexels.com/photos/995765/pexels-photo-995765.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Sydney Opera House">
+        </div>
+    </section>
+
+    <!-- Culture, Music, and Festivals -->
+    <section id="culture" class="section">
+        <div class="container">
+            <h2 class="section-title">Culture, Music & Festivals</h2>
+            
+            <div class="culture-overview">
+                <p>Australia's culture is a vibrant tapestry woven from Indigenous heritage spanning over 60,000 years, British colonial history, and multicultural immigration. This unique blend has created a laid-back yet dynamic society that celebrates diversity, creativity, and the great outdoors.</p>
+            </div>
+
+            <div class="music-section">
+                <h3>Musical Heritage</h3>
+                <div class="music-genres">
+                    <div class="genre-card">
+                        <h4>Rock Legends</h4>
+                        <p>AC/DC, INXS, Midnight Oil</p>
+                    </div>
+                    <div class="genre-card">
+                        <h4>Pop Icons</h4>
+                        <p>Kylie Minogue, Sia, Troye Sivan</p>
+                    </div>
+                    <div class="genre-card">
+                        <h4>Electronic</h4>
+                        <p>Flume, Rufus Du Sol</p>
+                    </div>
+                    <div class="genre-card">
+                        <h4>Indigenous Music</h4>
+                        <p>Traditional Aboriginal sounds, didgeridoo</p>
+                    </div>
+                    <div class="genre-card">
+                        <h4>Folk & Country</h4>
+                        <p>Contemporary Australian storytelling</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="festivals-section">
+                <h3>Celebrations & Festivals</h3>
+                <div class="festivals-grid">
+                    <div class="festival-card">
+                        <img src="https://images.pexels.com/photos/1666675/pexels-photo-1666675.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Australia Day">
+                        <div class="festival-content">
+                            <h4>Australia Day</h4>
+                            <p class="festival-date">January 26</p>
+                            <p>National day celebrating Australian culture and heritage</p>
+                        </div>
+                    </div>
+                    <div class="festival-card">
+                        <img src="https://images.pexels.com/photos/7414068/pexels-photo-7414068.jpeg?auto=compress&cs=tinysrgb&w=400" alt="ANZAC Day">
+                        <div class="festival-content">
+                            <h4>ANZAC Day</h4>
+                            <p class="festival-date">April 25</p>
+                            <p>Remembrance day honoring Australian and New Zealand armed forces</p>
+                        </div>
+                    </div>
+                    <div class="festival-card">
+                        <img src="https://images.pexels.com/photos/1190298/pexels-photo-1190298.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sydney Festival">
+                        <div class="festival-content">
+                            <h4>Sydney Festival</h4>
+                            <p class="festival-date">January</p>
+                            <p>International arts festival featuring music, theater, and visual arts</p>
+                        </div>
+                    </div>
+                    <div class="festival-card">
+                        <img src="https://images.pexels.com/photos/2072865/pexels-photo-2072865.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Melbourne Cup">
+                        <div class="festival-content">
+                            <h4>Melbourne Cup</h4>
+                            <p class="festival-date">November</p>
+                            <p>The race that stops a nation - Australia's most prestigious horse race</p>
+                        </div>
+                    </div>
+                    <div class="festival-card">
+                        <img src="https://images.pexels.com/photos/2747449/pexels-photo-2747449.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Vivid Sydney">
+                        <div class="festival-content">
+                            <h4>Vivid Sydney</h4>
+                            <p class="festival-date">May/June</p>
+                            <p>Festival of light, music, and ideas transforming Sydney's landmarks</p>
+                        </div>
+                    </div>
+                    <div class="festival-card">
+                        <img src="https://images.pexels.com/photos/8111902/pexels-photo-8111902.jpeg?auto=compress&cs=tinysrgb&w=400" alt="National Sorry Day">
+                        <div class="festival-content">
+                            <h4>National Sorry Day</h4>
+                            <p class="festival-date">May 26</p>
+                            <p>Day of remembrance for Indigenous Australians and reconciliation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Section -->
+    <section id="food" class="section">
+        <div class="container">
+            <h2 class="section-title">Australian Cuisine</h2>
+            
+            <div class="food-categories">
+                <div class="food-category">
+                    <h3>Main Dishes</h3>
+                    <div class="food-grid">
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/708587/pexels-photo-708587.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Meat Pie">
+                            <h4>Meat Pie</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Chicken Parmigiana">
+                            <h4>Chicken Parmigiana</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/1639565/pexels-photo-1639565.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Fish and Chips">
+                            <h4>Fish & Chips</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/725990/pexels-photo-725990.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Barramundi">
+                            <h4>Barramundi</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/4518843/pexels-photo-4518843.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Sausage Roll">
+                            <h4>Sausage Roll</h4>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="food-category">
+                    <h3>Desserts & Treats</h3>
+                    <div class="food-grid">
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/1055272/pexels-photo-1055272.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Lamington">
+                            <h4>Lamington</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/1055271/pexels-photo-1055271.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Pavlova">
+                            <h4>Pavlova</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/2067436/pexels-photo-2067436.jpeg?auto=compress&cs=tinysrgb&w=300" alt="ANZAC Biscuits">
+                            <h4>ANZAC Biscuits</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Fairy Bread">
+                            <h4>Fairy Bread</h4>
+                        </div>
+                        <div class="food-card">
+                            <img src="https://images.pexels.com/photos/2067435/pexels-photo-2067435.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Tim Tams">
+                            <h4>Tim Tams</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Geography Section -->
+    <section id="geography" class="section">
+        <div class="container">
+            <h2 class="section-title">Geography & Regions</h2>
+            
+            <div class="geography-content">
+                <div class="map-container">
+                    <div class="australia-map">
+                        <img src="https://images.pexels.com/photos/2101187/pexels-photo-2101187.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Australia Map">
+                        <div class="map-overlay">
+                            <div class="region-label northern">Northern Territory</div>
+                            <div class="region-label western">Western Australia</div>
+                            <div class="region-label south">South Australia</div>
+                            <div class="region-label queensland">Queensland</div>
+                            <div class="region-label nsw">New South Wales</div>
+                            <div class="region-label victoria">Victoria</div>
+                            <div class="region-label tasmania">Tasmania</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="geography-info">
+                    <div class="landscape-cards">
+                        <div class="landscape-card">
+                            <h4>The Outback</h4>
+                            <p>Vast arid interior covering 70% of Australia, home to unique wildlife and Indigenous culture</p>
+                        </div>
+                        <div class="landscape-card">
+                            <h4>Great Dividing Range</h4>
+                            <p>Mountain range stretching along the eastern coast, source of major river systems</p>
+                        </div>
+                        <div class="landscape-card">
+                            <h4>Northern Tropics</h4>
+                            <p>Tropical regions with rainforests, wetlands, and diverse ecosystems</p>
+                        </div>
+                        <div class="landscape-card">
+                            <h4>Coastal Cities</h4>
+                            <p>Major urban centers along the coastline, home to 80% of the population</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flag-section">
+                        <div class="australian-flag">
+                            <div class="flag-header">
+                                <div class="union-jack"></div>
+                                <div class="blue-field">
+                                    <div class="star southern-cross star-1"></div>
+                                    <div class="star southern-cross star-2"></div>
+                                    <div class="star southern-cross star-3"></div>
+                                    <div class="star southern-cross star-4"></div>
+                                    <div class="star southern-cross star-5"></div>
+                                    <div class="star commonwealth-star"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <p>The Australian Flag represents the nation's history and southern hemisphere location</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economic Activities Section -->
+    <section id="economy" class="section">
+        <div class="container">
+            <h2 class="section-title">Economic Activities by Region</h2>
+            
+            <div class="economy-grid">
+                <div class="economy-card">
+                    <h3>Eastern Australia</h3>
+                    <div class="economy-content">
+                        <ul>
+                            <li>Agriculture and livestock farming</li>
+                            <li>Manufacturing and industrial production</li>
+                            <li>International trade and commerce</li>
+                            <li>Financial services and technology</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="economy-card">
+                    <h3>Southern Australia</h3>
+                    <div class="economy-content">
+                        <ul>
+                            <li>World-renowned wine production</li>
+                            <li>Cereal crops and grain export</li>
+                            <li>Commercial fishing industry</li>
+                            <li>Sustainable forestry operations</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="economy-card">
+                    <h3>Western Australia</h3>
+                    <div class="economy-content">
+                        <ul>
+                            <li>Iron ore and gold mining</li>
+                            <li>Lithium and rare earth extraction</li>
+                            <li>Pearl farming and aquaculture</li>
+                            <li>Wheat and agricultural exports</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="economy-card">
+                    <h3>Northern Australia</h3>
+                    <div class="economy-content">
+                        <ul>
+                            <li>Cattle ranching and beef export</li>
+                            <li>Tourism and hospitality services</li>
+                            <li>Natural gas and LNG production</li>
+                            <li>Bauxite mining and processing</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="economy-card">
+                    <h3>Interior Australia</h3>
+                    <div class="economy-content">
+                        <ul>
+                            <li>Gold, uranium, and copper mining</li>
+                            <li>Sheep and cattle station operations</li>
+                            <li>Wool production and export</li>
+                            <li>Mineral exploration and development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Famous Australians Section -->
+    <section id="famous" class="section">
+        <div class="container">
+            <h2 class="section-title">Famous Australians</h2>
+            
+            <div class="famous-grid">
+                <div class="famous-card">
+                    <img src="https://images.pexels.com/photos/1102341/pexels-photo-1102341.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Sports Icon">
+                    <div class="famous-content">
+                        <h4>Sports Legends</h4>
+                        <p>Steve Irwin (Conservationist), Pat Rafter (Tennis), Ian Thorpe (Swimming)</p>
+                    </div>
+                </div>
+                
+                <div class="famous-card">
+                    <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Cinema Icons">
+                    <div class="famous-content">
+                        <h4>Cinema Icons</h4>
+                        <p>Hugh Jackman, Nicole Kidman, Chris Hemsworth, Cate Blanchett</p>
+                    </div>
+                </div>
+                
+                <div class="famous-card">
+                    <img src="https://images.pexels.com/photos/3862132/pexels-photo-3862132.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Science Leaders">
+                    <div class="famous-content">
+                        <h4>Science & Innovation</h4>
+                        <p>Elizabeth Blackburn (Nobel Prize), Barry Marshall (Medical Research)</p>
+                    </div>
+                </div>
+                
+                <div class="famous-card">
+                    <img src="https://images.pexels.com/photos/6962017/pexels-photo-6962017.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Political Leaders">
+                    <div class="famous-content">
+                        <h4>Political Leaders</h4>
+                        <p>Bob Hawke, John Howard, Julia Gillard (First Female PM)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environment Section -->
+    <section id="environment" class="section">
+        <div class="container">
+            <h2 class="section-title">Environment & Wildlife</h2>
+            
+            <div class="environment-content">
+                <div class="wildlife-section">
+                    <h3>Iconic Wildlife</h3>
+                    <div class="wildlife-grid">
+                        <div class="wildlife-card">
+                            <img src="https://images.pexels.com/photos/1687831/pexels-photo-1687831.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Kangaroo">
+                            <div class="wildlife-overlay">
+                                <h4>Kangaroo</h4>
+                                <p>Australia's national symbol and largest marsupial</p>
+                            </div>
+                        </div>
+                        <div class="wildlife-card">
+                            <img src="https://images.pexels.com/photos/459947/pexels-photo-459947.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Koala">
+                            <div class="wildlife-overlay">
+                                <h4>Koala</h4>
+                                <p>Unique marsupial that sleeps 18-22 hours per day</p>
+                            </div>
+                        </div>
+                        <div class="wildlife-card">
+                            <img src="https://images.pexels.com/photos/3551227/pexels-photo-3551227.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Platypus">
+                            <div class="wildlife-overlay">
+                                <h4>Platypus</h4>
+                                <p>One of only two egg-laying mammals in the world</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="ecosystem-challenges">
+                    <h3>Environmental Challenges & Conservation</h3>
+                    <div class="challenges-grid">
+                        <div class="challenge-card">
+                            <h4>Great Barrier Reef</h4>
+                            <p>World's largest coral reef system facing climate change threats. Conservation efforts include water quality improvement and coral restoration programs.</p>
+                        </div>
+                        <div class="challenge-card">
+                            <h4>Climate Change Impact</h4>
+                            <p>Rising temperatures and changing weather patterns affecting agriculture, wildlife habitats, and coastal communities.</p>
+                        </div>
+                        <div class="challenge-card">
+                            <h4>Bushfire Management</h4>
+                            <p>Implementing advanced fire management strategies and supporting communities in fire-prone areas through technology and preparedness.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Facts Section -->
+    <section id="facts" class="section">
+        <div class="container">
+            <h2 class="section-title">Key Facts About Australia</h2>
+            
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-icon">⛏️</div>
+                    <h4>World's Top Mineral Exporter</h4>
+                    <p>Leading global supplier of iron ore, coal, gold, and lithium</p>
+                </div>
+                
+                <div class="fact-card">
+                    <div class="fact-icon">🐑</div>
+                    <h4>Wool Production Leader</h4>
+                    <p>Produces over 25% of the world's wool, renowned for quality</p>
+                </div>
+                
+                <div class="fact-card">
+                    <div class="fact-icon">🍷</div>
+                    <h4>Major Wine Producer</h4>
+                    <p>Fourth largest wine exporter globally with world-class regions</p>
+                </div>
+                
+                <div class="fact-card">
+                    <div class="fact-icon">🌾</div>
+                    <h4>Agricultural Powerhouse</h4>
+                    <p>Major exporter of wheat, beef, and dairy products worldwide</p>
+                </div>
+                
+                <div class="fact-card">
+                    <div class="fact-icon">🏙️</div>
+                    <h4>Coastal Population</h4>
+                    <p>Over 80% of Australians live within 100km of the coast</p>
+                </div>
+                
+                <div class="fact-card">
+                    <div class="fact-icon">🌏</div>
+                    <h4>Sixth Largest Country</h4>
+                    <p>7.7 million km² with diverse climates and landscapes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="flag-icon">🇦🇺</span>
+                    <span>Australia</span>
+                </div>
+                <nav class="footer-nav">
+                    <a href="#hero">Home</a>
+                    <a href="#culture">Culture</a>
+                    <a href="#food">Food</a>
+                    <a href="#geography">Geography</a>
+                    <a href="#economy">Economy</a>
+                    <a href="#famous">Famous People</a>
+                    <a href="#environment">Environment</a>
+                    <a href="#facts">Key Facts</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Discover Australia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
